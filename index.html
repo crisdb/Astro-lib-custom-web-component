@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, minimum-scale=1, initial-scale=1, user-scalable=yes">
+
+  <title>Sample App stripped to only my work</title>
+  <meta name="description" content="Sample application using the Astro DoD Design System">
+
+  <!-- Global Styles //-->
+  <link rel="stylesheet" href="/public/css/astro.core.css">
+
+  <!-- Load WebComponent Polyfill //-->
+  <script src="/node_modules/@webcomponents/webcomponentsjs/webcomponents-loader.js"></script>
+
+  <!-- Load Astro App //-->
+  <script type="module" src="app.bundle.js" crossorigin></script>
+
+  <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
+
+  <style>
+    select {
+      font-size: 2rem !important;
+    }
+  </style>
+</head>
+
+<body class="dark-theme">
+  <astro-app></astro-app>
+</body>
+
+</html>

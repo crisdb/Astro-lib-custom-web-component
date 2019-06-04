@@ -1,0 +1,55 @@
+<div class="app-grid">
+	<div class="grid-zone grid-zone--header">
+		<rux-global-status-bar appname="Dashboard">
+
+			<div on-click="_showPopUp">Launch popups</div>
+
+			<rux-clock></rux-clock>
+
+			<status-indicators status="[[statusdata]]"></status-indicators>
+		</rux-global-status-bar>
+
+		<rux-pop-up-menu menu-items="[[_popMenuItems]]" target="{{_popMenuTarget}}">
+		</rux-pop-up-menu>
+	</div>
+
+	<div class="grid-zone grid-zone--sidebar">
+		<div class="grid-zone__content">
+
+		</div>
+	</div>
+
+	<main class="grid-zone grid-zone--main">
+		<div class="grid-zone__content">
+			<div class="grid-zone--main__subheader main__tabs">
+				<div class="rux-form-field-div-search">
+					<div class="rux-form-field search">
+						<input class="rux-form-field__text-input search" placeholder="Search …" type="search" />
+					</div>
+				</div>
+				<rux-tabs compact id="mainTabs" transparent class="rux-tabs">
+					<!--<rux-tab class="secondary-toolbar__tabs__tab" id="t0" role="tab">Contacts</rux-tab>-->
+					<!--<rux-tab class="secondary-toolbar__tabs__tab" id="t1" role="tab">Equipment</rux-tab>-->
+					<!--<rux-tab class="secondary-toolbar__tabs__tab" id="t2" role="tab">Schedule</rux-tab>-->
+					<rux-tab class="secondary-toolbar__tabs__tab" id="t3" role="tab">Tab Equip Mgr</rux-tab>
+
+				</rux-tabs>
+			</div>
+
+			<rux-tab-panels aria-labeledby="mainTabs" class="grid-zone grid-zone--main__content">
+
+				<!-- Eventually to be it's own app: Equipment Manager Tab -->
+				<rux-tab-panel aria-labeledby="t3" role="tabpanel">
+					<div class="grid-zone inner-grid">
+						<div class="grid-zone grid-zone--main__content__upper ">
+							<div class="grid-zone__label">
+								Equipment Manager
+							</div>
+							<equipment-manager></equipment-manager>
+						</div>
+					</div>
+				</rux-tab-panel>
+			</rux-tab-panels>
+		</div>
+	</main>
+</div>

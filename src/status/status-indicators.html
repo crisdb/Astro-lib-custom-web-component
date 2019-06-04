@@ -1,0 +1,30 @@
+<!-- Note: websocket is not currently running, mock values below  -->
+
+<ul class="status-indicators">
+	<li>
+		<rux-status status="[[status.ucaStatus.worstStatus]]" label="UCA" icon="monitoring:mission" notifications=[[status.ucaStatus.numMessages]]
+		 icon-size--small></rux-status>
+	</li>
+	<li class="software-icon">
+		<rux-status status="[[status.softwareStatus.worstStatus]]" label="Software" icon="monitoring:processor" notifications=[[status.softwareStatus.numMessages]]></rux-status>
+	</li>
+	<li class="vertical-line">
+	</li>
+	<li>
+		<rux-status status="[[status.rfStatus.worstStatus]]" label="RF" icon="monitoring:antenna" notifications=[[status.rfStatus.numMessages]]>
+		</rux-status>
+	</li>
+	<li>
+		<rux-status status="[[status.digitalStatus.worstStatus]]" label="DIGITAL" icon="monitoring:processor-alt"
+		 notifications=[[status.digitalStatus.numMessages]]></rux-status>
+	</li>
+	<li>
+		<rux-status status="[[status.commsStatus.worstStatus]]" label="COMMS" icon="monitoring:antenna-receive "
+		 notifications=[[status.commsStatus.numMessages]]>
+		</rux-status>
+	</li>
+	<li id="facilities">
+		<rux-status status="[[status.facilitiesStatus.worstStatus]]" label="FACILITIES" icon="monitoring:antenna-off"
+		 notifications=[[status.facilitiesStatus.numMessages]]></rux-status>
+	</li>
+</ul>

@@ -1,0 +1,401 @@
+<!-- Note: websocket is not currently running, mock values below  -->
+
+<!-- Dropdown Filters -->
+<div class="Dropdown-List-Container">
+    <div class="Dropdown-List">
+        <div class="Dropdown-List__Item">
+            <select id="statusFilterValue" value="{{ statusFilterValue::change }}" class="rux-select" required>
+                <dom-repeat items="{{initialStatus}}">
+                    <template is="dom-repeat" items="{{initialStatus}}">
+                        <option value$="{{item.statusName}}" selected$="[[is(statusFilterValue, item.statusName)]]">{{item.statusName}}</option>
+                    </template>
+                </dom-repeat>
+            </select>
+        </div>
+        <template is="dom-if" if="{{IsconsideredStatusEnable(statusFilterValue)}}">
+            <div class="Dropdown-List__Item">
+                <select id="consideredStatus" value="{{ consideredStatusValue::change }}"class="rux-select" required>
+                    <dom-repeat items="{{consideredStatus}}">
+                        <template is="dom-repeat" items="{{consideredStatus}}">
+                            <option value$="{{item.statusName}}" >{{item.statusName}}</option>
+                        </template>
+                    </dom-repeat>
+                </select>
+            </div>
+        </template>
+
+        <template is="dom-if" if="{{IsonlineStatusEnable(statusFilterValue)}}">
+            <div class="Dropdown-List__Item">
+                <select id="onlineStatus" value="{{ onlineStatusValue::change }}"class="rux-select" required>
+                    <dom-repeat items="{{onlineStatus}}">
+                        <template is="dom-repeat" items="{{onlineStatus}}">
+                            <option value$="{{item.statusName}}" >{{item.statusName}}</option>
+                        </template>
+                    </dom-repeat>
+                </select>
+            </div>
+        </template>
+
+        <template is="dom-if" if="{{IsAllocationStatusEnable(statusFilterValue)}}">
+            <div class="Dropdown-List__Item">
+                <select id="AllocationStatus" value="{{ AllocationStatusValue::change }}"class="rux-select" required>
+                    <dom-repeat items="{{AllocationStatus}}">
+                        <template is="dom-repeat" items="{{AllocationStatus}}">
+                            <option value$="{{item.statusName}}" >{{item.statusName}}</option>
+                        </template>
+                    </dom-repeat>
+                </select>
+            </div>
+        </template>
+    </div>
+</div>
+<!-- dropdowns end  -->
+
+<!-- icons -->
+<div id="list-of-icons">
+    <ul class="status-indicators__icons">
+        <li>
+            <rux-status
+                    status="off"
+                    label="UCA"
+                    icon="monitoring:mission">
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="off"
+                    label="Software"
+                    icon="monitoring:processor">
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="off"
+                    label="RF"
+                    icon="monitoring:antenna">
+            </rux-status>
+        </li>
+
+
+        <li>
+            <rux-status
+                    status="off"
+                    label="DIGITAL"
+                    icon="monitoring:processor-alt">
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="off"
+                    label="COMMS"
+                    icon="monitoring:antenna-receive">
+
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="off"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off">
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="off"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="off"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="off"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="off"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+    </ul>
+    <ul class="status-indicators__icons">
+        <li>
+            <rux-status
+                    status="serious"
+                    label="UCA"
+                    icon="monitoring:mission"
+                    icon-size--small
+                    notifications=5>
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="alert"
+                    label="Software"
+                    icon="monitoring:processor"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="caution"
+                    label="RF"
+                    icon="monitoring:antenna"
+                    notifications=5>
+            </rux-status>
+        </li>
+
+
+        <li>
+            <rux-status
+                    status="standby"
+                    label="DIGITAL"
+                    icon="monitoring:processor-alt"
+                    notifications=5>
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="off"
+                    label="COMMS"
+                    icon="monitoring:antenna-receive "
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+    </ul>
+    <ul class="status-indicators__icons">
+        <li>
+            <rux-status
+                    status="serious"
+                    label="UCA"
+                    icon="monitoring:mission"
+                    notifications=5
+                    icon-size--small>
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="alert"
+                    label="Software"
+                    icon="monitoring:processor"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="caution"
+                    label="RF"
+                    icon="monitoring:antenna"
+                    notifications=5>
+            </rux-status>
+        </li>
+
+
+        <li>
+            <rux-status
+                    status="standby"
+                    label="DIGITAL"
+                    icon="monitoring:processor-alt"
+                    notifications=5>
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="off"
+                    label="COMMS"
+                    icon="monitoring:antenna-receive "
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+    </ul>
+    <ul class="status-indicators__icons">
+        <li>
+            <rux-status
+                    status="serious"
+                    label="UCA"
+                    icon="monitoring:mission"
+                    icon-size--small
+                    notifications=5>
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="alert"
+                    label="Software"
+                    icon="monitoring:processor"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="caution"
+                    label="RF"
+                    icon="monitoring:antenna"
+                    notifications=5>
+            </rux-status>
+        </li>
+
+
+        <li>
+            <rux-status
+                    status="standby"
+                    label="DIGITAL"
+                    icon="monitoring:processor-alt"
+                    notifications=5>
+            </rux-status>
+        </li>
+
+        <li>
+            <rux-status
+                    status="off"
+                    label="COMMS"
+                    icon="monitoring:antenna-receive "
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li >
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+        <li>
+            <rux-status
+                    status="alert"
+                    label="FACILITIES"
+                    icon="monitoring:antenna-off"
+                    notifications=5>
+            </rux-status>
+        </li>
+    </ul>
+</div>
+<!-- icons end -->
+
+<!--Equipment Manager TAB ENDS  -->

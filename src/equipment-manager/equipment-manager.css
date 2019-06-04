@@ -1,0 +1,35 @@
+.Dropdown-List-Container {
+    display: flex;
+    flex: none;
+    flex-flow: row nowrap;
+    padding: 1rem;
+    padding-bottom: 1.5rem;
+}
+
+
+.Dropdown-List {
+    display: flex;
+    flex-flow: row nowrap;
+    align-content: flex-end;
+}
+
+.Dropdown-List__Item {
+    margin: 0 .5rem;
+}
+
+.Dropdown-List__ .rux-select {
+    min-width: 5rem;
+}
+
+.status-indicators__icons {
+    display: flex;
+    list-style: none;
+    margin-top: 10px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-bottom: 10px;
+    padding: 0;
+}
+#list-of-icons ul > li {
+    padding-top:10px;
+}

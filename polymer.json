@@ -1,0 +1,21 @@
+{
+  "entrypoint": "index.html",
+  "shell": "src/astro-app.js",
+  "extraDependencies": [
+    "public/fonts/*",
+    "public/css/*",
+    "node_modules/@webcomponents/webcomponentsjs/webcomponents-loader.js",
+    "node_modules/@webcomponents/webcomponentsjs/bundles/*",
+    "node_modules/@astrouxds/*",
+    "node_modules/@polymer/*"
+  ],
+  "lint": {
+    "rules": ["polymer-3"]
+  },
+  "builds": [
+    {
+      "css": { "minify": false },
+      "html": { "minify": false }
+    }
+  ]
+}
