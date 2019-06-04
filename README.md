@@ -1,10 +1,12 @@
 # sample-app-CB
-Customized Web Components Custom 
-Websocket currently not running (to be added back in for demo).
 
+## Deployment
 
 npm run build
+
 npm start
 
-http://localhost:8080 
+## Known Issues
+
+- Websocket currently not hosted. For code demo only at this time.
 
