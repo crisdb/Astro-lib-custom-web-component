@@ -7,6 +7,10 @@ The public guide for styling can be found here: https://astro-components.netlify
 
 ## Deployment
 
+(Install Node if not already)
+
+npm install
+
 npm run build
 
 npm start
