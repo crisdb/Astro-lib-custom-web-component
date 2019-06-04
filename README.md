@@ -1,5 +1,7 @@
 # sample-app-CB
-Web Components Custom Websocket
+Customized Web Components Custom 
+Websocket currently not running (to be added back in for demo).
+
 
 npm run build
 npm start
