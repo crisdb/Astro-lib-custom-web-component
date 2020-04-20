@@ -1,5 +1,5 @@
 # Demo App
-Customized web components using the open source Astro Dod library. 
+Customized web components using the open source Astro Department of Defense library. 
 
 The public guide for styling can be found here: https://astro-components.netlify.com/
 
