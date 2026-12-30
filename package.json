@@ -54,7 +54,7 @@
   "resolutions": {
     "@webcomponents/webcomponentsjs": "1.1.0",
     "minimist": "1.2.0",
-    "semver": "5.5.0",
+    "semver": "5.7.3",
     "object-assign": "4.1.1",
     "through2": "2.0.3",
     "vinyl": "0.5.3",
